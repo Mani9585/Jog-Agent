@@ -1,0 +1,84 @@
+{
+  "name": "Manikandan",
+  "email": "Manikandanvau@gmail.com",
+  "phone": "+919585389284",
+  "location": "Chennai, India",
+  "links": ["linkedin.com/in/manikandan-v-632676198"],
+  "summary": "Software Engineer I-A with practical experience in ETL, data integration, SQL optimization, and Unix shell automation. Experienced with Informatica PowerCenter and actively involved in migration to Informatica IDMC/IICS. Writes and tunes complex SQL, builds Unix shell automation for production jobs, and develops Python utilities that reduce manual effort. Strong collaborator who focuses on reliable, secure, and scalable data pipelines.",
+  "skills": [
+    "Informatica PowerCenter",
+    "Informatica IDMC / IICS (migration, mapping conversion, connectors, taskflows)",
+    "MS SQL",
+    "Oracle SQL",
+    "Complex queries",
+    "Stored procedures",
+    "Indexing",
+    "Partitioning",
+    "Query tuning",
+    "Unix shell scripting",
+    "cron",
+    "AutoSys",
+    "Python",
+    "Log parsing",
+    "Job orchestration",
+    "ETL best practices",
+    "Incremental loads",
+    "CDC patterns",
+    "Data validation",
+    "Reprocessing strategies",
+    "Spark",
+    "Hadoop",
+    "Git",
+    "Bitbucket",
+    "Linux",
+    "ReactJS",
+    "Flask",
+    "Requirement gathering",
+    "Troubleshooting",
+    "Documentation",
+    "Runbooks",
+    "Cross-functional collaboration"
+  ],
+  "experience": [
+    {
+      "company": "BA Continuum India Pvt. Ltd, Chennai",
+      "title": "Software Engineer I-A (Feb 2026 - Present); previously Software Engineer I-B (Aug 2023 - Feb 2026)",
+      "dates": "Aug 2023 - Present",
+      "bullets": [
+        "Wrote and tuned complex SQL queries and implemented indexing and partitioning strategies; reduced runtime for key jobs by 75%.",
+        "Maintained ETL mappings and workflows in Informatica PowerCenter and supported migration and modernization to Informatica IDMC/IICS (mapping conversion, connector validation, taskflow testing).",
+        "Built and maintained Unix shell scripts for scheduling, log rotation, and automated data processing; integrated scripts with AutoSys and cron.",
+        "Developed a Python + Shell LOG Analyzer tool to parse AutoSys job logs, extract primary error messages, and suggest remediation steps; reduced manual troubleshooting time.",
+        "Automated annual Disaster Recovery (DR) procedures and runbooks, reducing manual effort by ~70%.",
+        "Collaborated with DBAs, data engineers, and stakeholders to gather requirements, troubleshoot data workflows, and ensure security and compliance.",
+        "Led Spark framework upgrade activities to improve scalability and reliability."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "LOG Analyzer (Sep 2024 - Jun 2025)",
+      "bullets": [
+        "Created a lightweight utility (Python + Shell) that scans AutoSys logs, identifies failed jobs, extracts the main error, and suggests remediation steps; integrated results into team runbooks."
+      ]
+    },
+    {
+      "name": "D'sight Dashboard (Nov 2024 - Present)",
+      "bullets": [
+        "Built a monitoring dashboard (ReactJS + Flask + Oracle) to surface table health metrics (compression, partitioning, indexing, stale data) and visualize record growth trends for proactive optimization."
+      ]
+    }
+  ],
+  "education": [
+    {"school": "College of Engineering Guindy, Chennai", "degree": "Master of Computer Application (GPA: 7.61)", "dates": "2023"},
+    {"school": "Rajapalayam Rajus' College, Rajapalayam", "degree": "Bachelor of Science, Mathematics (GPA: 7.92)", "dates": "2020"}
+  ],
+  "certifications": [],
+  "languages": ["Tamil (native)", "English (professional)"],
+  "preferences": {
+    "target_titles": ["etl", "data engineer", "informatica", "idmc", "iics", "data integration", "sql developer", "data pipeline", "data warehouse"],
+    "exclude_title_words": ["senior director", "intern", "principal", "head of", "vp "],
+    "locations": ["india", "chennai", "bengaluru", "bangalore", "hyderabad", "pune", "remote", "worldwide", "anywhere", "apac"],
+    "min_score": 70
+  }
+}

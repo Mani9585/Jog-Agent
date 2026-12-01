@@ -1,0 +1,24 @@
+{
+  "remoteok": true,
+  "weworkremotely_feeds": [
+    "https://weworkremotely.com/categories/remote-programming-jobs.rss",
+    "https://weworkremotely.com/categories/remote-back-end-programming-jobs.rss"
+  ],
+  "greenhouse_boards": [
+    "airbnb",
+    "stripe"
+  ],
+  "lever_companies": [
+    "palantir"
+  ],
+  "adzuna": {
+    "enabled": true,
+    "country": "in",
+    "what": [
+      "informatica",
+      "etl developer",
+      "data engineer"
+    ],
+    "where": "chennai"
+  }
+}
